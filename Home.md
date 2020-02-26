@@ -16,6 +16,9 @@
 マイクロソフトがつくっている「ウィンドウズ10(Windows 10)」がインストールされたものと、アップルがつくっている「マックオーエス(macOS)」がインストールされたものだよ。
 ここではそれぞれのコンピュータにインストールするやり方を説明するよ。
 
+ - [ウィンドウズ10(Windows 10)の場合はこちら](#ウィンドウズ10windows-10の場合)
+ - [マックオーエス(macOS)の場合はこちら](#マックオーエスmacosの場合)
+
 ### ウィンドウズ10(Windows 10)の場合
 
 まずはインターネットから「デスクトップ版スモウルビー」をダウンロードしよう。
@@ -61,4 +64,24 @@ https://github.com/smalruby/smalruby3-desktop/releases
 
 ### マックオーエス(macOS)の場合
 
-WIP
+まずはインターネットから「デスクトップ版スモウルビー」をダウンロードしよう。
+
+SafariやGoogle Chromeなどのウェブブラウザを使って、
+https://github.com/smalruby/smalruby3-desktop/releases
+にアクセスしよう。
+
+すると、大きな字で「smalruby3-v0.9.0」のように表示されているよね。もしかすると「0.9.0」の部分は違うかもしれないけど似たようなものが表示されているよね。
+
+![smalruby3-v0.9.0](wiki/images/github_smalruby3-v0.9.0.png)
+
+そのすぐに下に「Smalruby3_Desktop_Setup.0.9.0.dmg」のように、最後が「.dmg」のもの(この.dmgを拡張子と言うよ)が表示されているから、それをダウンロード・インストールしよう。
+
+拡張子が「.dmg」のものをクリックしてダウンロードできたら、そのファイルをダブルクリックして開こう。
+
+![.dmgを開いてSmalruby3 Desktop.appをApplicatinsにドラッグ・アンド・ドロップする](wiki/images/macOS_install_1.png)
+
+そこの表示されている「Smalruby3 Desktop.app」をドラッグして、Applicationsにドロップしよう。これだけでインストールは完了だよ。
+
+他のアプリケーションと同じように「アプリケーション」フォルダの中に「Smalruby3 Desktop.app」があるので、それをダブルクリックすれば「デスクトップ版スモウルビー」を使えるよ。
+
+![.dmgを開いてSmalruby3 Desktop.appをApplicatinsにドラッグ・アンド・ドロップする](wiki/images/macOS_install_2.png)
