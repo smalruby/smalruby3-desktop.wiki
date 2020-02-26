@@ -80,7 +80,7 @@ https://github.com/smalruby/smalruby3-desktop/releases
 
 ![.dmgを開いてSmalruby3 Desktop.appをApplicatinsにドラッグ・アンド・ドロップする](wiki/images/macOS_install_1.png)
 
-そこの表示されている「Smalruby3 Desktop.app」をドラッグして、Applicationsにドロップしよう。これだけでインストールは完了だよ。
+そこに表示されている「Smalruby3 Desktop.app」をドラッグして、Applicationsにドロップしよう。これだけでインストールは完了だよ。
 
 他のアプリケーションと同じように「アプリケーション」フォルダの中に「Smalruby3 Desktop.app」があるので、それをダブルクリックすれば「デスクトップ版スモウルビー」を使えるよ。
 
